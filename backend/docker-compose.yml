@@ -1,0 +1,10 @@
+services:
+  hosting:
+    build: .
+    restart: always
+    ports: ["8080:8080"]
+    volumes: ["./data:/data"]
+    mem_limit: 2g
+    cpus: 2
+    pids_limit: 512
+    security_opt: ["no-new-privileges:true"]
